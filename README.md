@@ -42,4 +42,6 @@
 
 ## Projekty
 
-Wkrótce pojawią się tu moje projekty open source. Na razie zajrzyj na **[sienickiweb.pl](https://sienickiweb.pl)**.
+- 🎥 **[HussMC: Program Twórców](https://github.com/Patryk-Sienicki/hussmc-tworcy)**: plugin Velocity (Java) + panel Node.js + bot Discord na wspólnej bazie MongoDB. Głosowanie na twórców w grze, zabezpieczenia przed multikontami, wypłaty i logowanie przez Discord, TikTok i YouTube. [Zobacz na żywo](https://tworca.hussmc.pl)
+
+Więcej realizacji dla firm znajdziesz na **[sienickiweb.pl](https://sienickiweb.pl)**.
