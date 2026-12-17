@@ -13,7 +13,6 @@
 - 🌍 Robię strony wielojęzyczne (nawet 9 języków) z automatycznym wyborem języka
 - ⚡ Dbam o wydajność: wyniki 95+ w PageSpeed
 - 🎮 Od 2 lat prowadzę serwer Minecraft **[UltraHub.pl](https://ultrahub.pl)**: ok. 1500 graczy dziennie, rekord 3243, własne pluginy i zespół 10 adminów
-- 📍 Lublin · pracuję zdalnie
 
 ## Technologie
 
